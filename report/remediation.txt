@@ -1,0 +1,37 @@
+MEDIROZA GENERAL HOSPITAL
+SECURITY REMEDIATION PLAN
+
+1. USERNAME ENUMERATION
+- Display identical error messages for invalid usernames and passwords.
+- Apply login rate limiting.
+
+2. SQL INJECTION
+- Use prepared statements and parameterised queries.
+- Validate all user inputs.
+- Avoid exposing database errors.
+
+3. PDF ACCESS CONTROL
+- Store confidential PDFs outside the public web root.
+- Enforce authentication and authorisation for every download.
+- Use unique, strong passwords where encryption is required.
+
+4. WEAK PDF PASSWORDS
+- Use long, randomly generated passwords.
+- Avoid common passwords and predictable patterns.
+
+5. PDF METADATA
+- Remove unnecessary metadata before distribution.
+- Verify cleaned files before release.
+
+6. BACKUP DIRECTORY EXPOSURE
+- Disable directory listing.
+- Remove publicly accessible backup files.
+
+7. DATABASE BACKUP EXPOSURE
+- Store backups in restricted locations.
+- Encrypt backups at rest.
+- Restrict access and maintain audit logs.
+
+PRIORITY:
+Immediately restrict access to exposed reports and backups.
+Fix critical authentication and database exposure issues first.

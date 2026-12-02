@@ -1,0 +1,48 @@
+MEDIROZA GENERAL HOSPITAL
+PENETRATION TESTING FINDINGS
+Batch B082 | Week 4
+
+1. Username Enumeration
+Location: patient/login.php
+Severity: MEDIUM
+Impact: Reveals valid usernames through different login errors.
+
+2. SQL Injection Login Bypass
+Location: patient/login.php
+Severity: CRITICAL
+Impact: Authentication controls may be bypassed.
+
+3. Confidential Report Exposure
+Location: patient/reports/
+Severity: HIGH
+Impact: Confidential pathology reports may be exposed.
+
+4. Weak PDF Passwords
+Location: patient_report_*.pdf
+Severity: HIGH
+Impact: Weak passwords may allow unauthorised PDF access.
+
+5. Sensitive PDF Metadata
+Location: patient_report_3.pdf
+Severity: MEDIUM
+Impact: Metadata may disclose internal information.
+
+6. Backup Directory Exposure
+Location: old/
+Severity: CRITICAL
+Impact: Public directory listing may expose backup files.
+
+7. Database Backup Exposure
+Location: mediroza_db_backup_2019.sql
+Severity: CRITICAL
+Impact: Exposed database backups may disclose confidential
+staff and shareholder information.
+
+RECOMMENDATIONS
+- Use identical login error messages.
+- Use parameterised SQL queries.
+- Enforce report-level access controls.
+- Use strong unique PDF passwords.
+- Remove sensitive PDF metadata.
+- Disable public directory listing.
+- Store database backups outside the web root.
